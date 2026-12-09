@@ -12,11 +12,13 @@ cask "sill" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Sill.app"
 
   zap trash: [
+    "~/Library/Caches/me.saffer.sill.mac",
     "~/Library/Logs/Sill",
     "~/Library/Preferences/me.saffer.sill.mac.plist",
   ]
