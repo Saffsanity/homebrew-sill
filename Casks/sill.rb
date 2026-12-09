@@ -1,6 +1,6 @@
 cask "sill" do
-  version "0.6.2"
-  sha256 "27cd0a1f2a2d9c60655165a5a8e67772153c72a5defd755b3f43ec86c0b42229"
+  version "0.7.0"
+  sha256 "989c49bc63e24732d3bf557405bd9b09201d0079d22f647e4f6798f55b0e09b3"
 
   url "https://github.com/Saffsanity/sill/releases/download/v#{version}/Sill.dmg"
   name "Sill"
